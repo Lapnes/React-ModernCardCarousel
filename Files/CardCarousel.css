@@ -1,0 +1,305 @@
+/* AI GEN STYLE ---START--- */
+
+/* --- LAYOUT UTAMA --- */
+.carousel-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 40px 0;
+  font-family: "Arial", sans-serif;
+  overflow: hidden; /* Mencegah scrollbar horizontal muncul tiba-tiba */
+}
+
+/* --- CONTAINER 3D --- */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  height: 400px; /* Wajib ada height agar kartu tidak hilang */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  margin-bottom: 20px;
+}
+
+/* --- STYLE KARTU --- */
+.card-item {
+  position: absolute; /* Wajib absolute agar bisa ditumpuk */
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  /* Transisi halus untuk semua properti */
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out, filter 0.5s ease-in-out;
+  overflow: hidden;
+  top: 0; /* Pastikan nempel di atas container */
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+  z-index: 100;
+  pointer-events: none; /* Agar klik tembus ke card wrapper */
+}
+
+.card-info h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.card-info p {
+  margin: 5px 0 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* --- TOMBOL NAVIGASI --- */
+.nav-buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 20px;
+  z-index: 100; /* Agar tombol selalu bisa diklik  */
+}
+
+.nav-buttons button {
+  background: #333;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+  background: #555;
+  transform: scale(1.1);
+}
+
+/* AI GEN STYLE ---STOP--- */
+
+
+
+/* --- STYLING MODEL POPUP --- */
+
+.model-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(5px);
+  animation: fadeIn 0.3s ease;
+}
+
+.model-content {
+  background: #18181b;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  border: 1px solid #333;
+  color: white;
+  animation: slideUp 0.4s ease cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.close-btn:hover {
+  background: #ef4444;
+}
+
+.model-header {
+  position: relative;
+  height: 200px;
+}
+
+.model-img {
+  width: 100%;
+  height: 130%;
+  object-fit: cover;
+  object-position: center 20%;
+  mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+}
+
+.model-title {
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+}
+
+.model-title h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.badge {
+  background: #06b6d4;
+  color: black;
+  padding: 4px 10px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-top: 5px;
+  display: inline-block;
+}
+
+.model-body {
+  padding: 20px;
+}
+
+.model-body h3 {
+  font-size: 1rem;
+  color: #9ca3af;
+  margin-bottom: 10px;
+  margin-top: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.model-body h3:first-child {
+  margin-top: 0;
+}
+
+.model-body p {
+  line-height: 1.6;
+  color: #e4e4e7;
+  font-size: 0.95rem;
+}
+
+.team-grid {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+
+
+
+
+/* Member */
+.member-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #333;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+
+.member-avatar:hover {
+  transform: scale(1.2);
+  border-color: #06b6d4;
+  z-index: 5;
+}
+
+.hint-text {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: -5px;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+/* Update gaya Member Avatar */
+.member-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #333;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Efek saat avatar member AKTIF/DIKLIK */
+.member-avatar.active-avatar {
+  border-color: #06b6d4; /* Warna Cyan */
+  transform: scale(1.15); /* Membesar sedikit */
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.5); /* Glow effect */
+  z-index: 10;
+}
+
+/* Kotak Detail Member Baru */
+.member-detail-box {
+  background: #27272a; /* Zinc-800 */
+  border-left: 4px solid #06b6d4; /* Garis aksen kiri */
+  padding: 12px 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+  animation: slideDown 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.member-detail-box h4 {
+  margin: 0;
+  color: white;
+  font-size: 1rem;
+}
+
+.member-detail-box p {
+  margin: 2px 0 0 0;
+  color: #a1a1aa;
+  font-size: 0.85rem;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
