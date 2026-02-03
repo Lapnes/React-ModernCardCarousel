@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Emily Kim",
+    "desc": "Web Designer",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80",
+    "coverImage": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80",
+    "detail": "Emily bertanggung jawab atas antarmuka pengguna (UI) dan pengalaman pengguna (UX). Spesialis dalam desain minimalis dan interaktif.",
+    "members": [
+      {
+        "name": "Sarah",
+        "role": "UI Assistant",
+        "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&h=100&q=80"
+      },
+      {
+        "name": "David",
+        "role": "Icon Artist",
+        "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=100&h=100&q=80"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Michael Steward",
+    "desc": "App Developer",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80",
+    "coverImage": "https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80",
+    "detail": "Michael adalah lead developer untuk aplikasi mobile (iOS & Android). Ahli dalam React Native dan Swift.",
+    "members": [
+      {
+        "name": "Jason",
+        "role": "React Native Dev",
+        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&h=100&q=80"
+      },
+      {
+        "name": "Alex",
+        "role": "QA Tester",
+        "image": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?auto=format&fit=crop&w=100&h=100&q=80"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Emma Rodriguez",
+    "desc": "UX Specialist",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80",
+    "coverImage": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80",
+    "detail": "Emma melakukan riset pengguna mendalam untuk memastikan produk mudah digunakan oleh berbagai kalangan usia.",
+    "members": [
+      {
+        "name": "Linda",
+        "role": "Researcher",
+        "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&h=100&q=80"
+      },
+      {
+        "name": "Tom",
+        "role": "Data Analyst",
+        "image": "https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=100&h=100&q=80"
+      },
+      {
+        "name": "Jessica",
+        "role": "Interviewer",
+        "image": "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?auto=format&fit=crop&w=100&h=100&q=80"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Julia Gimmel",
+    "desc": "Product Manager",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80",
+    "coverImage": "https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80",
+    "detail": "Julia mengatur roadmap produk, sprint planning, dan memastikan tim bekerja sesuai target bisnis.",
+    "members": [
+      {
+        "name": "Robert",
+        "role": "Scrum Master",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&h=100&q=80"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Lisa Anderson",
+    "desc": "Marketing Lead",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80",
+    "coverImage": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80",
+    "detail": "Lisa menangani strategi pemasaran digital, SEO, dan kampanye media sosial untuk meningkatkan brand awareness.",
+    "members": [
+      {
+        "name": "Anna",
+        "role": "Content Writer",
+        "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=100&h=100&q=80"
+      },
+      {
+        "name": "Mark",
+        "role": "SEO Specialist",
+        "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=100&h=100&q=80"
+      }
+    ]
+  }
+]
